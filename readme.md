@@ -12,4 +12,4 @@ Responder perguntas de negócio sobre e-commerce usando Python, SQL, Power BI e 
 - src — funções reutilizáveis
 
 ## Decisões e aprendizados
-- (preencher a cada módulo)
+- Somente pedidos "deliverd" - Pedidos pedidos cancelados/em trânsito não representam receita realizada.
